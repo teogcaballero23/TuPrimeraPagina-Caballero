@@ -1,6 +1,6 @@
 # Blog Automotriz Caballero (Proyecto Django MVT)
 
-Bienvenido a la entrega del proyecto final de la primera etapa. Este proyecto modela un sistema de gestión para un blog/taller automotriz, con el fin de crear una comunidad.
+Bienvenido a la entrega de preparacion de la pagina web para el proyecto final. Este proyecto modela un sistema de gestión para un blog/taller automotriz, con el fin de crear una comunidad informativa automotriz.
 
 ## Estructura y Funcionalidades
 El proyecto cumple con el patrón MVT e incluye herencia de plantillas HTML. Se crearon 3 modelos en la base de datos:
@@ -8,7 +8,7 @@ El proyecto cumple con el patrón MVT e incluye herencia de plantillas HTML. Se 
 2. **Vehiculo**: Para registrar los autos en el taller.
 3. **Articulo**: Para publicar notas en el blog de la pagina.
 
-## Orden de prueba recomendado para el profesor:
+## Orden de prueba recomendado:
 Para probar correctamente las funcionalidades, siga estos pasos desde el menú de navegación superior:
 
 1. **Cargar Vehículo:** Ingrese a esta sección y registre un auto nuevo (ej: Mercedes Benz c63, 2016; Peugeot 207, 2012).
