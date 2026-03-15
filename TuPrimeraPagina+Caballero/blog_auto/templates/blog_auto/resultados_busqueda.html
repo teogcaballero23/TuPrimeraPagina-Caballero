@@ -1,0 +1,15 @@
+{% extends 'blog_auto/padre.html' %}
+{% block contenido %}
+    <h2>Resultados para la búsqueda: "{{ criterio }}"</h2>
+    
+    <ul>
+        {% for auto in vehiculos %}
+            <li><strong>{{ auto.marca }} {{ auto.modelo }}</strong> - Año: {{ auto.anio }}</li>
+        {% empty %}
+            <li>No hay vehículos que coincidan con esa búsqueda en el taller.</li>
+        {% endfor %}
+    </ul>
+    
+    <br>
+    <a href="{% url 'BuscarVehiculo' %}">Volver a buscar</a>
+{% endblock %}

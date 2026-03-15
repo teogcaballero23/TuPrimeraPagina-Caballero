@@ -1,0 +1,8 @@
+{% extends 'blog_auto/padre.html' %}
+{% block contenido %}
+    <h2>🔎 Buscar Vehículo en la Base de Datos</h2>
+    <form method="GET">
+        {{ mi_formulario.as_p }}
+        <button type="submit" style="padding: 10px; background-color: #17a2b8; color: white; border: none; border-radius: 5px;">Buscar</button>
+    </form>
+{% endblock %}

@@ -1,0 +1,9 @@
+{% extends 'blog_auto/padre.html' %}
+{% block contenido %}
+    <h2>Redactar Nuevo Artículo</h2>
+    <form method="POST">
+        {% csrf_token %}
+        {{ mi_formulario.as_p }}
+        <button type="submit" style="padding: 10px; background-color: #ffc107; border: none; border-radius: 5px;">Publicar Artículo</button>
+    </form>
+{% endblock %}
